@@ -1,0 +1,50 @@
+Validation summary — version 0.1.0 (unreleased)
+
+Previously executed environment
+Windows AMD64; Python 3.10.20; torch 2.5.1+cpu; torchvision 0.20.1+cpu.
+Other tested dependency versions are listed in requirements-tested.txt.
+
+Recorded checks (2026-12-07)
+- python -m pip install -e .: passed.
+- python -m pip install .: passed after removing the editable installation.
+- python -m pip check: passed for both installations; no broken requirements.
+- python -m compileall textile_cf scripts tests: passed.
+- python -m textile_cf --help and textile-cf --help: passed.
+- Ordinary installation import/CLI also checked outside the source directory.
+- python -m unittest discover -s tests -v: 30 tests passed in 11.112 seconds.
+  This includes 28 existing tests plus two demo tests; not a 30-test execution
+  matrix for both installation modes or multiple operating systems.
+- python scripts/run_demo.py --output runs/demo_01: passed on CPU with six
+  generated cases and eighteen evaluations (six self, twelve off-diagonal).
+- Demo checks covered offline execution, image-dependent responses, finite values,
+  local changes, deterministic numerical output, loader restoration and no overwrite.
+- Synthetic paper_protocol_complete values were False, as expected for a partial run.
+
+Documentation revision
+The research source, tests, experiment configurations and dependency files are unchanged.
+Detailed numerical definitions were retained in docs/experiments.md. The real research
+example, aggregate reference results and detailed source manifest were omitted from this
+candidate pending permission. Those files are not runtime/test inputs. The historical
+mapping config used by a repeat-mapping test is retained locally pending transfer approval.
+This revision does not claim a new installation, full test-suite or demo execution.
+Detailed original logs and source provenance remain in the local internal archive.
+
+Checks executed for this documentation revision (2026-12-08)
+- 34 candidate files enumerated; 17 Python files, five configs, three package/dependency
+  files and LICENSE_PENDING.txt remain byte-identical to the internal baseline.
+- README/document relative links and section anchor resolve; synthetic image decodes.
+- Module help, six subcommand help pages, demo help and planner help: nine passed.
+- Historical repeat-mapping test: one passed from this candidate in 0.004 seconds.
+  python -m unittest test_paper_reporting.RepeatAndAlignmentTests.test_historical_mapping_and_new_resnet_fallback -v
+  The tests directory was added to PYTHONPATH for this targeted invocation.
+- No full suite, installation, demo run or research experiment was repeated.
+
+Limits
+No full manuscript experiment, research-weight performance reproduction, retraining,
+GPU/other-OS matrix or universal dependency-version compatibility was established.
+The demo uses procedural data and untrained substitutes, not study performance results.
+Natural-language/VLM/LLM/RAG and GUI functionality is not implemented.
+Existing training log text mentions plateau rollback although the preserved code does
+not perform it. The analysis mask threshold differs from the quantitative pixel metric.
+License, authorship and external transfer require separate decisions. No public release
+or completed rights/security review is implied.

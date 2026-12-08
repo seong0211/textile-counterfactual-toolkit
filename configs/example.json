@@ -1,0 +1,77 @@
+{
+  "device": "cpu",
+  "threads": 2,
+  "batch_size": 2,
+  "generation_cudnn_tf32": true,
+  "save_examples": true,
+  "images_csv": "images.example.csv",
+  "checkpoint_class_names": [
+    "a 정상",
+    "b 봉비",
+    "c 봉탈",
+    "d 찝힘",
+    "e 꿀렁",
+    "f 실뜸",
+    "g 퍼커링",
+    "h 오염및손상",
+    "i 바늘자국",
+    "j 밑실보임",
+    "k 이중박음"
+  ],
+  "classifiers": [
+    {
+      "name": "convnext_tiny",
+      "checkpoint": "../weights/convnext_tiny/classifier.pth",
+      "train_dir": "../data/generator_train/convnext_tiny",
+      "validation_dir": "../data/generator_validation/convnext_tiny"
+    },
+    {
+      "name": "resnet50",
+      "checkpoint": "../weights/resnet50/classifier.pth",
+      "train_dir": "../data/generator_train/resnet50",
+      "validation_dir": "../data/generator_validation/resnet50"
+    },
+    {
+      "name": "efficientnet_v2_s",
+      "checkpoint": "../weights/efficientnet_v2_s/classifier.pth",
+      "train_dir": "../data/generator_train/efficientnet_v2_s",
+      "validation_dir": "../data/generator_validation/efficientnet_v2_s"
+    }
+  ],
+  "training": {
+    "max_epochs": 100000,
+    "patience": 100
+  },
+  "generators": [
+    {
+      "id": "convnext_tiny_target10_trial1",
+      "guiding_classifier": "convnext_tiny",
+      "target": 10,
+      "trial": 1,
+      "report_repeat": 1,
+      "condition": "Reference",
+      "architecture": "unet",
+      "checkpoint": "../weights/convnext_tiny/target_10/trial_1/unet_best.pth"
+    },
+    {
+      "id": "resnet50_target10_trial2",
+      "guiding_classifier": "resnet50",
+      "target": 10,
+      "trial": 2,
+      "report_repeat": 1,
+      "condition": "Reference",
+      "architecture": "unet",
+      "checkpoint": "../weights/resnet50/target_10/trial_2/unet_best.pth"
+    },
+    {
+      "id": "efficientnet_v2_s_target10_trial1",
+      "guiding_classifier": "efficientnet_v2_s",
+      "target": 10,
+      "trial": 1,
+      "report_repeat": 1,
+      "condition": "Reference",
+      "architecture": "unet",
+      "checkpoint": "../weights/efficientnet_v2_s/target_10/trial_1/unet_best.pth"
+    }
+  ]
+}

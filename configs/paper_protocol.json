@@ -1,0 +1,66 @@
+{
+  "evaluation_normal_images": 143,
+  "target_classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "guiding_classifiers": [
+    "convnext_tiny",
+    "resnet50",
+    "efficientnet_v2_s"
+  ],
+  "reference_runs_per_target": 5,
+  "reference_generators": 150,
+  "generated_cases_per_guide": 7150,
+  "all_evaluation_predictions": 64350,
+  "off_diagonal_evaluation_predictions": 42900,
+  "ablation_runs_per_target": 1,
+  "conditions": {
+    "Reference": {
+      "generator": "unet",
+      "stochastic": true,
+      "mse_lambda": 10
+    },
+    "A1": {
+      "generator": "unet",
+      "stochastic": false,
+      "mse_lambda": 10
+    },
+    "A2": {
+      "generator": "unet",
+      "stochastic": true,
+      "mse_lambda": 1
+    },
+    "A3": {
+      "generator": "unet",
+      "stochastic": true,
+      "mse_lambda": 100
+    },
+    "A4": {
+      "generator": "segnet",
+      "stochastic": true,
+      "mse_lambda": 10
+    }
+  },
+  "image_size": 224,
+  "training_batch_size": 32,
+  "validation_batch_size": 11,
+  "learning_rate": 0.0001,
+  "early_stopping_patience": 100,
+  "max_epochs": 100000,
+  "metrics_changed_threshold_normalized": 0.01,
+  "display_mask_threshold_rgb255": 15,
+  "action_threshold_rgb255": 5,
+  "keep_probability_threshold": 0.4,
+  "target_probability_cap": 0.99,
+  "historical_seed_note": "Full historical seeds are not all recorded; new explicit seeds do not recreate historical weights.",
+  "A4_note": "Architecture comparison also changes encoder/decoder details; not an isolated single-edge skip removal."
+}

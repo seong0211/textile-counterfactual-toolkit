@@ -1,0 +1,76 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+data/
+weights/
+runs/
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.log
+.env
+configs/*.local.json
+configs/images.local.csv
+
+# Local environments, caches and build/install artifacts
+venv/
+env/
+ENV/
+.venv*/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.cache/
+pip-wheel-metadata/
+*.tmp
+*.temp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Local data, model exports and execution artifacts
+datasets/
+raw_data/
+private_data/
+checkpoints/
+outputs/
+logs/
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.local.json
+*.local.csv
+
+# Credentials and local environment variables
+.env.*
+.aws/
+.ssh/
+*credentials*.json
+*secrets*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Internal review material; keep outside any external release
+docs/internal/
+internal_review/
+private/
+STEP*_작업보고.txt
+
+# Approval-pending assets must not be reintroduced accidentally.
+docs/paper_example/
+reference_results/
+/provenance.json
+
+# Ignore rules do not remove tracked content or existing Git history.
