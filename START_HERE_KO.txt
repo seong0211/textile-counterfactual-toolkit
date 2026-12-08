@@ -12,33 +12,24 @@ python -m pip install --upgrade pip
 python -m pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
 python -m pip install -e .
 
-3. 합성 데모
-python scripts/run_demo.py --output runs/demo_01
-설치 후 인터넷·실제 데이터·학습 가중치 없이 CPU에서 실행합니다.
-합성 이미지 2장으로 생성 6건·평가 18건을 만듭니다. 학습되지 않은 대체 모델이며
-분류기명·클래스명은 호환용 식별자입니다. 실제 논문 성능이나 결함 정답을 뜻하지 않습니다.
-기존 출력 폴더는 거부하므로 반복할 때 새 경로를 지정하세요.
-
-4. 실제 연구 데이터로 실행
+3. 연구 데이터로 실행
+입력 이미지와 학습된 분류기·생성기 체크포인트를 별도로 준비해야 합니다.
 configs/example.json 및 images.example.csv를 example.local.json 및 images.local.csv로
 복사하고 이미지 목록·체크포인트 경로·클래스 순서를 지정합니다.
-JSON 경로는 JSON 기준, 이미지 경로는 CSV 기준입니다. 데이터·가중치는 별도로 필요합니다.
+JSON 경로는 JSON 기준, 이미지 경로는 CSV 기준입니다. 예제 경로에는 실제 자료가 없습니다.
 python -m textile_cf run --config configs/example.local.json --output runs/example_01
 학습은 train 명령으로 별도 수행합니다. 학습·단계별 실행·A1–A4 명령은 README.md,
 상세 지표·반복 매핑·논문 집계 정의는 docs/experiments.md를 참고하세요.
 
-5. 결과 확인
-데모 폴더의 DEMO_README.txt와 demo_metadata.json부터 확인합니다.
-results/examples/: 이미지·이진 마스크, results/tables/: 평가·지표 CSV,
-results/figures/: 행렬·그래프, synthetic_demo_comparison.png: 합성 비교 그림.
+4. 결과 확인
+지정한 출력 폴더의 cases.jsonl과 predictions.jsonl에 생성·평가 결과가 기록됩니다.
+examples/: 이미지·이진 마스크, tables/: 평가·지표 CSV, figures/: 행렬·그래프.
 정량 변경 픽셀(정규화 채널 차이 >0.01)과 표시 마스크(8비트 RGB 최대 차이 >15)는 다릅니다.
-
-6. 검증 및 이용 제한
-기존 환경에서 30개 기능 테스트와 설치·CLI·오프라인 데모를 검증했습니다.
-이번 문서 정리에서 설치·전체 테스트·데모를 다시 실행한 것은 아닙니다.
-전체 논문 재현, 모든 OS/GPU 지원, 자연어 설명 기능을 제공하거나 검증하지 않았습니다.
 README에는 실제 연구에서 저장한 Clean2 이중박음 사례와 교차평가 결과를 표시합니다.
-이는 run_demo.py 실행 결과가 아닙니다. 합성 데모 실행 기능은 그대로 유지됩니다.
-선택된 사례 그림과 해당 예측 CSV만 추가했으며 전체 데이터·참조 집계·상세 출처는 제외합니다.
-paper_reference.json은 반복 매핑 테스트의 의존 파일로 유지됩니다.
+
+5. 검증 및 이용 제한
+현재 기능 테스트는 28개입니다. 설치·CLI 검증의 이전 기록과 이번 검사 범위는
+VALIDATION.txt를 참고하세요. 전체 논문 실험을 재현했다고 주장하지 않습니다.
+전체 데이터·학습 가중치·참조 집계·상세 출처는 제공하지 않습니다.
+데이터와 가중치의 제공 방식은 아직 결정하지 않았습니다.
 라이선스와 소프트웨어 저작자가 미확정입니다. LICENSE_PENDING.txt를 확인하세요.

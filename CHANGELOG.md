@@ -9,16 +9,20 @@
 - Per-case metrics, class/condition summaries and paper-specific aggregation.
 - Explicit source/report repeat labels and incomplete-grid validation.
 - Image/mask export, cross-evaluation matrices and distribution plots.
-- Offline synthetic demo and 30 functionality tests.
+- 28 functionality tests for the research toolkit.
 - Installation, usage and experiment documentation.
 
 ### Documentation
 
 - Separated concise usage instructions from detailed experiment definitions.
-- Replaced the README synthetic illustration with the saved Clean2 research example
-  and its prediction CSV for private review; retained the executable synthetic demo.
+- Included the saved Clean2 research example and its prediction CSV for private review.
 - Kept full research data, aggregate reference results and detailed internal provenance separate.
 - Preserved existing source, tests, configuration and dependency files.
+
+### Removed
+
+- Optional synthetic execution demo and its two dedicated tests.
+- Demo commands and procedural-output instructions from the usage documentation.
 
 ### Limitations
 

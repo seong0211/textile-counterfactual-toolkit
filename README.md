@@ -20,12 +20,12 @@ Overlapped stitch, while ResNet50 predicts Stain & damage for the same modified 
 The comparison illustrates differing classifier responses to the generated visual cues;
 it does not establish identical internal representations or aggregate performance.
 
-These are saved research outputs, **not results of the synthetic demo**. Probabilities
-come from stored continuous FP32 evaluation; the PNGs are display previews.
+These are saved research outputs. Probabilities come from stored continuous FP32
+evaluation; the PNGs are display previews.
 The binary mask uses a maximum 8-bit RGB difference greater than 15, distinct from
 the quantitative changed-pixel metric. [Stored predictions](docs/assets/paper_example_predictions.csv)
-provide the values before display rounding. Research images and trained weights are
-not required for the separate synthetic Quick Start below.
+provide the values before display rounding. Running the research pipeline requires
+separately supplied input images and trained checkpoints.
 
 ## Installation
 
@@ -42,24 +42,7 @@ python -m textile_cf --help
 
 Ordinary installation with `python -m pip install .` was also checked.
 See [tested dependency versions](requirements-tested.txt). Installation may require
-internet access; the installed demo does not.
-
-## Quick Start
-
-```sh
-python scripts/run_demo.py --output runs/demo_01
-```
-
-The CPU demo needs no research data, trained checkpoints or additional dependencies.
-It generates two procedural images, six modified cases and eighteen evaluations
-(six self-evaluations and twelve cross-evaluations). Model names and defect labels
-are compatibility identifiers, not trained research models or ground truth.
-
-Start with `runs/demo_01/DEMO_README.txt` and `demo_metadata.json`.
-Images, tables and plots are in `results/examples/`, `results/tables/` and
-`results/figures/` under that directory. Existing output directories are refused;
-use a new path for each run. Demo rule descriptors are not checkpoints: run them
-through `run_demo.py`, not the research CLI.
+internet access.
 
 ## Data and Checkpoints
 
@@ -69,8 +52,8 @@ Research runs require separately supplied images and trained weights. Copy
 checkpoint paths and checkpoint class order. JSON paths are relative to the JSON
 file; image paths are relative to the CSV. Example paths do not contain actual data.
 
-The historical mapping in `configs/paper_reference.json` is retained locally because
-a repeat-mapping test reads it. Its external transfer remains pending approval.
+The historical mapping in `configs/paper_reference.json` is retained because
+a repeat-mapping test reads it.
 It cannot run without matching checkpoints and a complete image manifest.
 See [experiment preparation](docs/experiments.md).
 
@@ -127,9 +110,8 @@ denominators and repeat handling are in [Outputs and Metrics](docs/experiments.m
 
 ## Validation and Limitations
 
-Previous validation passed 30 functionality tests, editable and ordinary package
-installation, dependency checks and CLI checks. The synthetic demo ran offline on
-CPU. These are recorded checks, not a new run for this documentation revision.
+The current suite passed all 28 functionality tests. Previous validation covered
+editable and ordinary package installation, dependency checks and CLI checks.
 See [validation summary](VALIDATION.txt).
 
 The full manuscript experiments have not been rerun using this package. Other OS/GPU

@@ -15,8 +15,8 @@ flowchart LR
 
 Research runs supply image manifests, pretrained checkpoints and experiment
 configuration. Outputs include modified-image previews, continuous FP32 tensors,
-prediction records, CSV tables and plots. The synthetic demo follows the same
-pipeline using procedural images and untrained substitute models.
+prediction records, CSV tables and plots. Input images and trained checkpoints
+must be supplied separately for generation and evaluation.
 
 ## Data and execution
 

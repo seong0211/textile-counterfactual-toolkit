@@ -1,3 +1,17 @@
+Current validation status — 2026-12-08
+
+The optional synthetic execution demo and its two dedicated tests were removed.
+The remaining 28 functionality tests passed in 7.098 seconds using:
+python -m unittest discover -s tests -v
+Environment: existing Windows/Python 3.10.20 CPU validation environment.
+Research modules, configurations, retained tests and the recorded research figure
+are unchanged. Documentation links and absence of demo imports were checked.
+No new research experiment, real-weight inference or model training was performed.
+Research generation/evaluation requires input images and trained checkpoints.
+
+Historical validation records below describe earlier repository revisions.
+References to 30 tests and the former demo are historical, not current features.
+
 Validation summary — version 0.1.0 (unreleased)
 
 Previously executed environment
