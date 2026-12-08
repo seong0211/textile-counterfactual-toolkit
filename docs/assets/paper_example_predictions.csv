@@ -1,0 +1,4 @@
+﻿guiding_classifier,evaluation_classifier,predicted_class,confidence_percent,target_class,target_probability_percent,cross_evaluation,case_id,trial,png_predicted_class
+ConvNeXt-Tiny,ConvNeXt-Tiny,Overlapped stitch,99.99440908,Overlapped stitch,99.99440908,False,1f0fa8673f59328ec94b4473,4,Overlapped stitch
+ConvNeXt-Tiny,ResNet50,Stain & damage,56.48741126,Overlapped stitch,43.15762222,True,1f0fa8673f59328ec94b4473,4,Stain & damage
+ConvNeXt-Tiny,EfficientNetV2-S,Overlapped stitch,99.73860383,Overlapped stitch,99.73860383,True,1f0fa8673f59328ec94b4473,4,Overlapped stitch

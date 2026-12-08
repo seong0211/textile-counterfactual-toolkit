@@ -8,16 +8,24 @@ configuration and result visualization.
 Related manuscript: *Counterfactual analysis of visual decision cues in deep
 learning-based textile defect classifiers* (submitted; not yet published).
 
-Local review candidate. External upload, including private hosting, is pending approval.
+Private research repository. Public release and licensing remain pending.
 
 ## Example Results
 
-![Synthetic demo: procedural originals, local modifications and binary difference masks.](docs/assets/synthetic_demo_comparison.png)
+![Recorded Overlapped stitch example: original image, ConvNeXt-guided modification, binary difference mask and predictions from three classifiers.](docs/assets/paper_example.png)
 
-This saved output comes from the synthetic demo, using untrained rule-based
-substitute models. It illustrates the workflow, not manuscript performance or
-physical defect identity. C/R/E labels identify demo substitutes. Actual fabric
-images and recorded research results are omitted pending permission.
+This recorded study example (Clean2, image bn163) targets **Overlapped stitch** using
+ConvNeXt-Tiny as the guiding classifier. ConvNeXt-Tiny and EfficientNetV2-S predict
+Overlapped stitch, while ResNet50 predicts Stain & damage for the same modified image.
+The comparison illustrates differing classifier responses to the generated visual cues;
+it does not establish identical internal representations or aggregate performance.
+
+These are saved research outputs, **not results of the synthetic demo**. Probabilities
+come from stored continuous FP32 evaluation; the PNGs are display previews.
+The binary mask uses a maximum 8-bit RGB difference greater than 15, distinct from
+the quantitative changed-pixel metric. [Stored predictions](docs/assets/paper_example_predictions.csv)
+provide the values before display rounding. Research images and trained weights are
+not required for the separate synthetic Quick Start below.
 
 ## Installation
 

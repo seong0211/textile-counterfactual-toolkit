@@ -15,12 +15,13 @@
 ### Documentation
 
 - Separated concise usage instructions from detailed experiment definitions.
-- Used a recorded synthetic-demo image for the example; withheld real research
-  assets, aggregate results and detailed internal provenance pending permission.
+- Replaced the README synthetic illustration with the saved Clean2 research example
+  and its prediction CSV for private review; retained the executable synthetic demo.
+- Kept full research data, aggregate reference results and detailed internal provenance separate.
 - Preserved existing source, tests, configuration and dependency files.
 
 ### Limitations
 
 - Full research data and trained checkpoints are not supplied.
 - Complete manuscript experiments have not been rerun with this package.
-- License, software authorship and external-hosting permission remain unresolved.
+- License, software authorship and public release remain unresolved.

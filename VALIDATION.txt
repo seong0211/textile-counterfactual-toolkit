@@ -48,3 +48,11 @@ Existing training log text mentions plateau rollback although the preserved code
 not perform it. The analysis mask threshold differs from the quantitative pixel metric.
 License, authorship and external transfer require separate decisions. No public release
 or completed rights/security review is implied.
+
+Recorded research illustration update (2026-12-08)
+- Replaced the README-only synthetic illustration with the unchanged saved Clean2
+  overview and its existing three-row prediction CSV, at the user's request for private hosting.
+- Source-copy hashes, README relative links and unchanged Python file hashes checked.
+- Predictions remain stored FP32 results; no inference, training, demo or tests rerun.
+- The executable synthetic demo remains unchanged. The previous exclusion record above
+  describes the earlier candidate; this update includes only the selected figure and CSV.

@@ -19,6 +19,9 @@ The preserved training log describes a plateau rollback, but the implementation 
 not perform that rollback. No such behavior was added. The original training-preview
 heatmap is retained; exported analysis examples use the documented binary mask.
 
-The documentation image is an unchanged copy of an existing synthetic-demo output,
-not a real fabric sample or a newly executed experiment. Private hosting approval is
-also required for code, method descriptions and demo materials before transfer.
+The README illustration is an unchanged copy of the recorded Clean2 research overview,
+with its saved three-classifier prediction CSV. It is not a new experiment or an output
+of the synthetic demo. The original study assets and complete internal provenance remain
+in the local archive. This selected example was added at the user's request for private
+hosting; this does not authorize public release, assign a license or supply the full dataset.
+The separate synthetic demo and its procedural inputs remain unchanged.
