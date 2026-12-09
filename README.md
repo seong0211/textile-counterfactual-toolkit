@@ -8,8 +8,6 @@ configuration and result visualization.
 Related manuscript: *Counterfactual analysis of visual decision cues in deep
 learning-based textile defect classifiers* (submitted; not yet published).
 
-Private research repository. Public release and licensing remain pending.
-
 ## Example Results
 
 ![Recorded Overlapped stitch example: original image, ConvNeXt-guided modification, binary difference mask and predictions from three classifiers.](docs/assets/paper_example.png)
@@ -131,5 +129,5 @@ software authorship.
 
 ## License
 
-No open-source license has been selected or granted. See [LICENSE_PENDING.txt](LICENSE_PENDING.txt).
-Use and external hosting remain subject to the relevant rights and disclosure decisions.
+No open-source license has been granted. Licensing terms have not yet been finalized.
+See [LICENSE_PENDING.txt](LICENSE_PENDING.txt).

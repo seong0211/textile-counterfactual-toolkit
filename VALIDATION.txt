@@ -9,6 +9,12 @@ are unchanged. Documentation links and absence of demo imports were checked.
 No new research experiment, real-weight inference or model training was performed.
 Research generation/evaluation requires input images and trained checkpoints.
 
+Repository documentation update — 2026-12-09
+The repository is now public; licensing terms remain unresolved. This update changes
+documentation only. The latest functionality-test record remains the 28-test run above;
+no tests, installation or research experiments were rerun for this update.
+Public visibility does not establish clearance of image or patent-related rights.
+
 Historical validation records below describe earlier repository revisions.
 References to 30 tests and the former demo are historical, not current features.
 

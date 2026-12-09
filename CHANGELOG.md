@@ -15,7 +15,8 @@
 ### Documentation
 
 - Separated concise usage instructions from detailed experiment definitions.
-- Included the saved Clean2 research example and its prediction CSV for private review.
+- Included the saved Clean2 research example and its prediction CSV.
+- Updated repository-status and license notices after the repository became public.
 - Kept full research data, aggregate reference results and detailed internal provenance separate.
 - Preserved existing source, tests, configuration and dependency files.
 
@@ -28,4 +29,4 @@
 
 - Full research data and trained checkpoints are not supplied.
 - Complete manuscript experiments have not been rerun with this package.
-- License, software authorship and public release remain unresolved.
+- License and software authorship remain unresolved.

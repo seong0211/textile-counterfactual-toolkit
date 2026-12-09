@@ -57,8 +57,8 @@ the six off-diagonal directions give 42,900 evaluations. No generation-success f
 applied. ResNet historical source trials 2–6 are retained as source IDs; `report_repeat`
 maps them to reporting repeats 1–5. Original historical Full seeds are not all available.
 
-Historical aggregate results and the detailed source manifest are withheld from this
-candidate pending external-transfer permission. Portable wrappers
+Historical aggregate results and the detailed source manifest are not included in this
+repository. Portable wrappers
 have not rerun the complete paper experiment; CPU/GPU and batch/backend differences may
 change borderline outputs. The paper generated with cuDNN TF32 allowed and evaluated with
 TF32 disabled; these stages remain separate and recorded in run metadata.
