@@ -1,4 +1,10 @@
-Current validation status — 2026-12-08
+License and metadata update — 2026-12-09
+Software code and usage documentation are licensed under MIT. Research images and
+evaluation results are excluded; StitchingNet retains its separate CC BY-NC 4.0 license.
+The latest functionality-test record remains the 28-test run below. No functionality
+tests or research experiments were rerun for this license update.
+
+Current functionality validation status — 2026-12-08
 
 The optional synthetic execution demo and its two dedicated tests were removed.
 The remaining 28 functionality tests passed in 7.098 seconds using:
@@ -9,8 +15,8 @@ are unchanged. Documentation links and absence of demo imports were checked.
 No new research experiment, real-weight inference or model training was performed.
 Research generation/evaluation requires input images and trained checkpoints.
 
-Repository documentation update — 2026-12-09
-The repository is now public; licensing terms remain unresolved. This update changes
+Historical repository documentation update — 2026-12-09 (before MIT adoption)
+At that revision the repository was public and licensing terms were unresolved. That update changed
 documentation only. The latest functionality-test record remains the 28-test run above;
 no tests, installation or research experiments were rerun for this update.
 Public visibility does not establish clearance of image or patent-related rights.

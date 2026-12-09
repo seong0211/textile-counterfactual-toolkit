@@ -14,6 +14,9 @@
 
 ### Documentation
 
+- Applied the MIT License to software code and usage documentation; research images
+  and evaluation results are excluded, and StitchingNet retains CC BY-NC 4.0.
+
 - Separated concise usage instructions from detailed experiment definitions.
 - Included the saved Clean2 research example and its prediction CSV.
 - Updated repository-status and license notices after the repository became public.
@@ -29,4 +32,4 @@
 
 - Full research data and trained checkpoints are not supplied.
 - Complete manuscript experiments have not been rerun with this package.
-- License and software authorship remain unresolved.
+- Research images and evaluation results are not covered by the software MIT License.

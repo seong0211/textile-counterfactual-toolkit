@@ -55,7 +55,7 @@ The original StitchingNet dataset is available through the
 [Mendeley Data](https://data.mendeley.com/datasets/6tdthsjgfc/1).
 StitchingNet is licensed under
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); this dataset license
-is separate from the toolkit's unresolved software license.
+is separate from the toolkit's MIT software license.
 
 ### Preparation
 
@@ -145,9 +145,9 @@ Software: Textile Counterfactual Research Toolkit, version 0.1.0.
 Related manuscript: *Counterfactual analysis of visual decision cues in deep
 learning-based textile defect classifiers* (submitted).
 
-Software authorship is not yet confirmed; no formal `CITATION.cff`, DOI or
-publication date is supplied. Manuscript authorship is not assumed to determine
-software authorship.
+No formal `CITATION.cff`, software DOI or publication date is supplied.
+The software copyright holder is identified in [LICENSE](LICENSE); this does not
+define manuscript authorship or individual software contributions.
 
 Original StitchingNet paper:
 
@@ -157,5 +157,12 @@ Design and Engineering*, 12(4), 140–154. https://doi.org/10.1093/jcde/qwaf037
 
 ## License
 
-No open-source license has been granted. Licensing terms have not yet been finalized.
-See [LICENSE_PENDING.txt](LICENSE_PENDING.txt).
+The software code and accompanying usage documentation in this repository are
+licensed under the [MIT License](LICENSE).
+
+The StitchingNet dataset is licensed separately under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+Actual research images and evaluation results, including
+`docs/assets/paper_example.png` and `docs/assets/paper_example_predictions.csv`,
+are excluded from the MIT License. Third-party materials remain subject to their
+respective rights and licenses.

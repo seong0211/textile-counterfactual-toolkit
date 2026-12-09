@@ -16,7 +16,7 @@ python -m pip install -e .
 본 연구는 StitchingNet을 기반으로 한 직물 이미지 데이터셋을 사용합니다.
 원본 데이터셋의 다운로드 경로는 공식 저장소에서 확인할 수 있습니다.
 https://github.com/hyungjungkim/StitchingNet
-StitchingNet의 CC BY-NC 4.0 라이선스는 본 소프트웨어의 미확정 라이선스와 별개입니다.
+StitchingNet의 CC BY-NC 4.0 라이선스는 본 소프트웨어의 MIT 라이선스와 별개입니다.
 입력 이미지와 학습된 분류기·생성기 체크포인트를 별도로 준비해야 합니다.
 configs/example.json 및 images.example.csv를 example.local.json 및 images.local.csv로
 복사하고 이미지 목록·체크포인트 경로·클래스 순서를 지정합니다.
@@ -38,5 +38,6 @@ README에는 실제 연구에서 저장한 Clean2 이중박음 사례와 교차�
 VALIDATION.txt를 참고하세요. 전체 논문 실험을 재현했다고 주장하지 않습니다.
 전체 데이터·학습 가중치·참조 집계·상세 출처는 제공하지 않습니다.
 데이터와 가중치의 제공 방식은 아직 결정하지 않았습니다.
-오픈소스 라이선스는 아직 부여되지 않았으며, 이용 조건과 소프트웨어 저작자는 미확정입니다.
-LICENSE_PENDING.txt를 확인하세요.
+소프트웨어 코드와 관련 사용 설명서는 MIT License에 따라 제공됩니다. LICENSE를 확인하세요.
+실제 연구 이미지와 평가 결과(docs/assets/의 대표 이미지 및 예측 CSV 포함)는 MIT 적용 대상에서 제외됩니다.
+외부 자료의 기존 권리 및 라이선스는 유지됩니다.
