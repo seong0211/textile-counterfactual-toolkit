@@ -44,11 +44,33 @@ internet access.
 
 ## Data and Checkpoints
 
+### Dataset
+
+This study uses a textile image dataset based on StitchingNet (Jung et al., 2025),
+covering 11 fabric types, one normal class, and ten defect classes.
+
+The original StitchingNet dataset is available through the
+[official GitHub repository](https://github.com/hyungjungkim/StitchingNet), with downloads on
+[Kaggle](https://www.kaggle.com/datasets/hyungjung/stitchingnet-dataset) and
+[Mendeley Data](https://data.mendeley.com/datasets/6tdthsjgfc/1).
+StitchingNet is licensed under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); this dataset license
+is separate from the toolkit's unresolved software license.
+
+### Preparation
+
+Download and extract StitchingNet, then prepare the input image manifest and model
+checkpoints as described below. Downloading the original dataset alone does not
+reproduce the study's complete experiments.
+
 Research runs require separately supplied images and trained weights. Copy
 `configs/example.json` to `configs/example.local.json` and
 `configs/images.example.csv` to `configs/images.local.csv`, then set the manifest,
-checkpoint paths and checkpoint class order. JSON paths are relative to the JSON
-file; image paths are relative to the CSV. Example paths do not contain actual data.
+checkpoint paths and checkpoint class order. The CSV uses `id,path` columns with
+unique image IDs; set `images_csv` to `images.local.csv` in the copied JSON.
+JSON paths are relative to the JSON file; image paths are relative to the CSV.
+Example paths do not contain actual data. Once images and trained classifier and
+generator checkpoints are available, follow [Training and Evaluation](#training-and-evaluation).
 
 The historical mapping in `configs/paper_reference.json` is retained because
 a repeat-mapping test reads it.
@@ -126,6 +148,12 @@ learning-based textile defect classifiers* (submitted).
 Software authorship is not yet confirmed; no formal `CITATION.cff`, DOI or
 publication date is supplied. Manuscript authorship is not assumed to determine
 software authorship.
+
+Original StitchingNet paper:
+
+Jung, W.-K., Kang, J., Kwon, W., and Kim, H. (2025). StitchingNet and deep transfer
+learning method for sewing stitch defect detection. *Journal of Computational
+Design and Engineering*, 12(4), 140–154. https://doi.org/10.1093/jcde/qwaf037
 
 ## License
 

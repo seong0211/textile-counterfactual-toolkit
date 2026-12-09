@@ -20,10 +20,15 @@ must be supplied separately for generation and evaluation.
 
 ## Data and execution
 
+For StitchingNet sources and download links, see the [dataset overview](../README.md#dataset).
+After extracting the dataset, select the input images for your experiment and prepare
+trained classifier and generator checkpoints separately.
+
 Copy `configs/example.json` to `configs/example.local.json` and
 `configs/images.example.csv` to `configs/images.local.csv`. Set `images_csv`, image paths
-and checkpoint paths. JSON paths resolve relative to the JSON file; image paths resolve
-relative to the CSV file. Supply ordered checkpoint class names exactly as stored in the
+and checkpoint paths. Use `id,path` CSV columns with unique image IDs and set
+`images_csv` to `images.local.csv` in the copied JSON. JSON paths resolve relative to the JSON
+file; image paths resolve relative to the CSV file. Supply ordered checkpoint class names exactly as stored in the
 weights. English display names are defined in `textile_cf/io.py`.
 
 ```sh
